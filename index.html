@@ -229,7 +229,7 @@
   .prefoot { position: relative; background: var(--ink); overflow: hidden; min-height: 300px; display: flex; align-items: center; }
   .prefoot-photo {
     position: absolute; inset: 0;
-    background-image: url('images/auto-jed.jpg');
+    background-image: url('auto-jed.jpg');
     background-size: cover; background-position: 62% 50%;
   }
   .prefoot-shade {
@@ -238,7 +238,7 @@
   }
   .prefoot-tex {
     position: absolute; inset: 0; opacity: 0.14;
-    background: url('images/texturas/chevron-verde.jpg') center / cover no-repeat;
+    background: url('texturas/chevron-verde.jpg') center / cover no-repeat;
     -webkit-mask-image: linear-gradient(90deg, #000 0%, #000 16%, transparent 42%);
     mask-image: linear-gradient(90deg, #000 0%, #000 16%, transparent 42%);
   }
@@ -665,7 +665,7 @@
 
 <header class="site-head">
   <div class="wrap">
-    <button class="logo-btn" type="button" aria-label="Ir al inicio"><img class="logo" src="images/logo-jed.png" alt="JED"></button>
+    <button class="logo-btn" type="button" aria-label="Ir al inicio"><img class="logo" src="logo-jed.png" alt="JED"></button>
     <button class="nav-toggle" type="button" id="navToggle" aria-label="Abrir el menú" aria-expanded="false" aria-controls="navMenu">
       <span class="barra"></span><span class="barra"></span><span class="barra"></span>
     </button>
@@ -693,10 +693,10 @@
 <div id="view-inicio">
   <section class="hero" id="hero">
     <div class="hero-tex" aria-hidden="true">
-      <span class="on" style="background-image:url('images/texturas/chevron-verde.jpg')"></span>
-      <span style="background-image:url('images/texturas/chevron-blanco.jpg')"></span>
-      <span style="background-image:url('images/texturas/chevron-rojo.jpg')"></span>
-      <span style="background-image:url('images/texturas/chevron-azul.jpg')"></span>
+      <span class="on" style="background-image:url('texturas/chevron-verde.jpg')"></span>
+      <span style="background-image:url('texturas/chevron-blanco.jpg')"></span>
+      <span style="background-image:url('texturas/chevron-rojo.jpg')"></span>
+      <span style="background-image:url('texturas/chevron-azul.jpg')"></span>
     </div>
     <div class="wrap">
       <div class="slides">
@@ -924,7 +924,7 @@
   <div class="prefoot-shade" aria-hidden="true"></div>
   <div class="prefoot-tex" aria-hidden="true"></div>
   <div class="wrap">
-    <img class="prefoot-logo" src="images/logo-jed-big.png" alt="JED">
+    <img class="prefoot-logo" src="logo-jed-big.png" alt="JED">
   </div>
 </section>
 
@@ -961,7 +961,7 @@
 
   function typeKeyOf(p) { return p.type && TYPES[p.type] ? p.type : null; }
   function typeLabel(p) { const k = typeKeyOf(p); return k ? TYPES[k].label : 'Tipo a confirmar'; }
-  const photoSrc = code => (window.PHOTOS && PHOTOS[code]) || ('images/productos/' + code.replace(/\//g, '-') + '.jpg?v=4');
+  const photoSrc = code => (window.PHOTOS && PHOTOS[code]) || ('productos/' + code.replace(/\//g, '-') + '.jpg?v=4');
   const $ = id => document.getElementById(id);
 
   const grid = $('grid'), empty = $('empty'), countEl = $('count'), titleEl = $('resultsTitle');
